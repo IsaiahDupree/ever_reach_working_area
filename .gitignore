@@ -1,0 +1,13 @@
+.env
+*.p8
+*.pem
+*.key
+*.jks
+*.keystore
+supabase/*service_role*.json
+supabase/*anon*.json
+
+# Ignore test docs and reports (may contain sensitive examples)
+test/README.md
+test/automated-tests/README.md
+test/automated-tests/reports/
